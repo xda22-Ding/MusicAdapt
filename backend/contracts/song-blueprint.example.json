@@ -1,0 +1,56 @@
+{
+  "blueprint": {
+    "fileName": "input-song.mp3",
+    "durationSeconds": 214.4,
+    "sampleRate": 44100,
+    "channelCount": 2,
+    "estimatedTempo": 96,
+    "estimatedKey": "G major / relative minor",
+    "stages": [
+      {
+        "id": "stems",
+        "label": "Stem Separation",
+        "status": "needs_backend",
+        "detail": "Use a backend separator like Demucs to create vocal, drums, bass, and other stems."
+      }
+    ],
+    "melodyNotes": [
+      {
+        "id": "note-1",
+        "startSeconds": 12.2,
+        "endSeconds": 12.8,
+        "pitchHz": 196.0,
+        "midi": 55,
+        "noteName": "G3",
+        "confidence": 0.81
+      }
+    ],
+    "lyricsSegments": [
+      {
+        "id": "lyrics-segment-1",
+        "startSeconds": 0,
+        "endSeconds": 22,
+        "text": "",
+        "status": "backend_required"
+      }
+    ],
+    "structureSegments": [
+      {
+        "id": "segment-1",
+        "label": "Verse",
+        "startSeconds": 22,
+        "endSeconds": 48,
+        "energy": "medium"
+      }
+    ]
+  },
+  "targetSpec": {
+    "genre": "Folk / Acoustic",
+    "singerMode": "voice_class",
+    "singerValue": "成熟男声",
+    "leadInstrument": "Acoustic Guitar",
+    "tempoRatio": 0.82,
+    "keyShift": -2,
+    "arrangementPrompt": "从摇滚改成民谣，整体速度放慢，主奏改成木吉他或钢琴。"
+  }
+}
